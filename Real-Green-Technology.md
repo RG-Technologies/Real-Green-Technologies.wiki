@@ -1,0 +1,2 @@
+Welcome to the Real-Green-Technologies wiki!
+The Company is solely a Marketing Company, owned by Ronnie Mbhele "it's CEO and CO-Founder with the aim of uplifting and promoting businesses via online digital platforms. 
